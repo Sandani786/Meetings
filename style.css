@@ -1,0 +1,94 @@
+.container{
+    /* border: 2px solid red; */
+    background-color: black;
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 300px;
+     gap: 0px;
+}
+.down{
+   color: white;
+ padding-left: 0px; 
+   font-size: 20px;
+   align-self:center;
+}
+.audio i{
+    /* display: flex; */
+    justify-content: space-evenly;
+    font-size: 30px;
+    color: white;
+    padding-left: 60px;   
+
+}
+.vedio i{
+    justify-content: space-evenly;
+    font-size: 30px;
+    color: white;
+     padding-left: 60px; 
+}
+.people i{
+    justify-content: space-evenly;
+    font-size: 30px;
+    color: white;
+     padding-left: 60px; 
+}
+.chat i{
+    justify-content: space-evenly;
+    font-size: 30px;
+    color: white;
+     padding-left: 60px; 
+}
+.share i{
+    justify-content: space-evenly;
+    font-size: 30px;
+    color: white;
+     padding-left: 60px; 
+}
+.pause i{
+    justify-content: space-evenly;
+    font-size: 30px;
+    color: white;
+     padding-left: 60px; 
+}
+.pencle i{
+    justify-content: space-evenly;
+    font-size: 30px;
+    color: white;
+     padding-left: 60px; 
+}
+.hide i{
+    justify-content: space-evenly;
+    font-size: 30px;
+    color: white;
+     padding-left: 60px; 
+}
+.dot i{
+    justify-content: space-evenly;
+    font-size: 30px;
+    color: white;
+     padding-left: 60px; 
+}
+p{
+    color: white;
+     padding-left: 60px; 
+}
+
+.cont2{
+    /* border: 2px solid green; */
+    display: flex;
+}
+.item1{
+   
+border: 2px solid green;
+height: 20px;
+width: 20%;
+margin-left: 500px;
+background-color: green;
+}
+.item2{
+border: 2px solid green;
+height: 20px;
+width: 20%;
+background-color: red;
+}
